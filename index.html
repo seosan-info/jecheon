@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>제천시 생활정보 | 병의원·약국·마트·놀이터 704곳 · 축제·공연 149건</title>
-<meta name="description" content="제천시 생활 정보를 한 장에. 병의원·약국 268, 마트·편의·전통시장 250, 운동·체육 111, 놀이터·키즈카페 75곳, 제천시청에서 차로 1~3시간 아이 나들이 362곳(1시간 22·1~2시간 102·2~3시간 238), 축제·공연 149건, 12월 할인·이벤트 55개 브랜드(제천 172개 지점), 제천 시내버스 236개 노선까지 2026년 12월 12일 기준 공개 자료와 지도 교차확인으로 정리했습니다.">
+<meta name="description" content="제천시 생활 정보를 한 장에. 병의원·약국 268, 마트·편의·전통시장 250, 운동·체육 111, 놀이터·키즈카페 75곳, 제천시청에서 차로 1~3시간 아이 나들이 362곳(1시간 22·1~2시간 102·2~3시간 238), 축제·공연 149건, 12월 할인·이벤트 55개 브랜드(제천 172개 지점), 제천 시내버스 112개 노선까지 2026년 12월 12일 기준 공개 자료와 지도 교차확인으로 정리했습니다.">
 <meta name="keywords" content="제천, 제천 가볼만한곳, 의림지, 청풍호반케이블카, 청풍문화유산단지, 배론성지, 박달재, 리솜포레스트, 제천 한방엑스포, 제천 야간병원, 제천 시내버스, 아이랑 갈만한곳, 축제, 마트 휴무일">
 <meta name="theme-color" content="#f5f6f2">
 <meta property="og:type" content="website">
@@ -1216,6 +1216,9 @@ body.lock{overflow:hidden}
 .tmore{border:0;background:none;color:var(--blue);font:inherit;font-size:12.5px;font-weight:600;padding:4px 0;cursor:pointer}
 .tbook{margin-left:auto;display:inline-flex;align-items:center;height:34px;padding:0 14px;border-radius:9px;background:var(--green);color:#fff;font-size:13.5px;font-weight:700;text-decoration:none;white-space:nowrap}
 .tbook:hover{background:var(--green-d)}
+.tbook + .tbook{margin-left:0}
+.tbook.alt{background:var(--paper);color:var(--green-d);border:1px solid var(--green-l)}
+.tbook.alt:hover{background:var(--green-s)}
 @media(hover:hover){.tchip:hover{border-color:var(--green-l)}}
 
 /* ── 히어로 제목 오른쪽: 홈 화면에 추가 (작은 알약 버튼) ───────── */
@@ -1755,7 +1758,9 @@ const TERM_INFO = {"name":"제천버스터미널(시외) · 제천고속버스�
 const TERM_ROUTES = [{"id":"jc-0","dest":"서울(동서울)","kind":"시외","fare":"","dur":"약 1시간 50분","times":["06:30","07:00","07:30","08:00","09:00","10:30","11:00","13:30","14:00","15:00","15:30","16:00","18:00","18:30"],"note":"요일에 따라 일부 편은 쉬어 갑니다. 출발 시각은 터미널 공지·버스타고에서 확인하세요.","book":"bustago","srch":"제천 동서울"},{"id":"jc-1","dest":"서울(강남·경부)","kind":"고속","fare":"","dur":"약 2시간","times":["06:00","06:40","07:20","08:00","09:00","10:00","10:30","11:00","13:00","13:40","14:20","15:00","15:40","16:20","17:00","17:40","19:30","20:30"],"note":"코버스에서 예매합니다. 제천하소에서 타는 편도 있습니다.","book":"kobus","srch":"제천 서울경부"},{"id":"jc-2","dest":"인천공항","kind":"시외","fare":"","dur":"약 2시간 50분","times":["05:15","06:05","11:30"],"note":"05:15 편은 김포공항을 먼저 들릅니다. 오후 출발편이 없습니다.","book":"bustago","srch":"제천 인천공항"},{"id":"jc-3","dest":"인천","kind":"시외","fare":"","dur":"약 2시간 40분","times":["07:35","11:00","14:50","16:50"],"note":"2026-12-01부터 06:30·14:00 편이 빠졌습니다. 시각은 예매처에서 확인하세요.","book":"bustago","srch":"제천 인천"},{"id":"jc-4","dest":"성남","kind":"시외","fare":"","dur":"약 1시간 35분","times":["08:00","10:50","12:00","14:00","16:50","20:00"],"note":"출발 시각은 버스타고에서 확인하세요.","book":"bustago","srch":"제천 성남"},{"id":"jc-5","dest":"수원","kind":"시외","fare":"","dur":"약 2시간 10분","times":["08:20","09:45","12:40","15:00","16:45","18:30"],"note":"백운·봉양·장호원을 경유하는 편이 있습니다.","book":"bustago","srch":"제천 수원"},{"id":"jc-6","dest":"동대구","kind":"시외","fare":"","dur":"약 2시간 20분","times":["08:10","10:10","12:50","16:50","19:40"],"note":"시외버스로 운행합니다. 시각은 예매처에서 확인하세요.","book":"bustago","srch":"제천 동대구"},{"id":"jc-7","dest":"원주","kind":"시외","fare":"","dur":"약 40분","times":[],"note":"배차가 잦습니다. 출발 시각은 1688-1633 또는 버스타고에서 확인하세요.","book":"bustago","srch":"제천 원주"},{"id":"jc-8","dest":"청주 · 충주 · 단양","kind":"시외","fare":"","dur":"청주 약 2시간 30분 · 충주 약 1시간 · 단양 약 40분","times":[],"note":"하루 몇 회뿐인 노선이 있어요. 출발 시각은 터미널(1688-1633)에서 확인하세요.","book":"bustago","srch":"제천 청주"},{"id":"jc-9","dest":"영월 · 태백 · 강릉","kind":"시외","fare":"","dur":"영월 약 40분 · 태백 약 2시간","times":[],"note":"11번 승차홈에서 탑니다. 출발 시각은 터미널에서 확인하세요.","book":"bustago","srch":"제천 태백"},{"id":"jc-10","dest":"제천역 (KTX·ITX)","kind":"기차","fare":"코레일 요금표","dur":"시내에서 차로 5분","times":[],"note":"중앙선 KTX·ITX-새마을과 태백선 열차가 섭니다. 시각은 코레일 시간표로 확인하세요.","book":"korail","srch":"제천역"}];
 const TERM_BOOK = {
   kobus: 'https://www.kobus.co.kr/mrs/rotinf.do',
-  bustago: 'https://www.bustago.or.kr/newweb/kr/ticket/ticket.do'
+  bustago: 'https://www.bustago.or.kr/newweb/kr/ticket/ticket.do',
+  korail: 'https://www.korail.com/ticket/main',
+  srt: 'https://etk.srail.kr/main.do'
 };
 const TERM_BANDS = [['am','오전 (~12시)'],['pm','오후 (12~18시)'],['ev','저녁 (18시~)']];
 const TERM_KINDS = [['고속','고속'],['시외','시외'],['공항','공항']];
@@ -2671,6 +2676,10 @@ function termCard(r){
       : '';
     return `<div class="tdir">${head}<div class="tc-times${many ? ' many' : ''}">${body}</div></div>`;
   };
+  const bookHref = TERM_BOOK[r.book] || '';
+  const bookLabel = r.book === 'korail' ? '코레일 예매' : '예매하기';
+  const srtBtn = bookHref && r.book === 'korail' && /SRT/.test(r.dest)
+    ? `<a class="tbook alt" href="${TERM_BOOK.srt}" target="_blank" rel="noopener">SRT 예매</a>` : '';
   return `<article class="tcard" data-open="false" data-kind="${r.kind}">
     <div class="tc-h"><span class="tbadge ${cls}">${r.kind}</span><b class="tc-d">${termEsc(r.dest)}</b>${favBtn('bus:' + r.id, true, false)}</div>
     <p class="tc-m">${meta}</p>
@@ -2678,7 +2687,7 @@ function termCard(r){
     <div class="tdirs">${groups.map(groupHtml).join('')}</div>
     <div class="tc-f">
       ${many ? `<button class="tmore" type="button" data-label="${shown}회 모두 보기">${shown}회 모두 보기</button>` : ''}
-      <a class="tbook" href="${TERM_BOOK[r.book]}" target="_blank" rel="noopener">예매하기</a>
+      ${bookHref ? `<a class="tbook" href="${bookHref}" target="_blank" rel="noopener">${bookLabel}</a>${srtBtn}` : ''}
     </div>
   </article>`;
 }
