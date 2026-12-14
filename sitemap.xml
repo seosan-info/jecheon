@@ -5,6 +5,10 @@
     <lastmod>2026-12-14</lastmod>
   </url>
   <url>
+    <loc>https://seosan-info.github.io/jecheon/special.html</loc>
+    <lastmod>2026-12-14</lastmod>
+  </url>
+  <url>
     <loc>https://seosan-info.github.io/jecheon/guide/</loc>
     <lastmod>2026-12-14</lastmod>
   </url>
@@ -151,11 +155,5 @@
   <url>
     <loc>https://seosan-info.github.io/jecheon/guide/dong/gyo-dong/</loc>
     <lastmod>2026-12-14</lastmod>
-  </url>
-  <url>
-    <loc>https://seosan-info.github.io/jecheon/special.html</loc>
-    <lastmod>2026-12-14</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.9</priority>
   </url>
 </urlset>
